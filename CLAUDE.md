@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-This is the marketing/landing page for [EmpiriQal.ai](https://empiriqal.ai) — a static single-page site with no build tooling, no framework, and no dependencies beyond Google Fonts.
+This is the company page for [EmpiriQal.ai](https://empiriqal.ai), served at about.empiriqal.ai — a static single-page site with no build tooling, no framework, and no dependencies beyond Google Fonts.
 
 ## Development
 
@@ -20,4 +20,4 @@ Everything lives in a single file: [index.html](index.html).
 
 ## Deployment
 
-Hosted on GitHub Pages. The `CNAME` file points the custom domain to `empiriqal.ai`. Pushing to `main` deploys automatically.
+Hosted on GitHub Pages. The `CNAME` file points the custom domain to `about.empiriqal.ai` (empiriqal.ai is the app, on Firebase App Hosting). Pushing to `main` deploys automatically.
